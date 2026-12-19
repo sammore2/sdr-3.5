@@ -51,5 +51,6 @@
   "excludeCharacterSelectTypes": [
     "npc"
   ],
-  "starterOutfit": "peasant"
+  "starterOutfit": "peasant",
+  "manifest": "https://github.com/sammore2/sdr-3.5/releases/latest/download/ruleset.json"
 }
